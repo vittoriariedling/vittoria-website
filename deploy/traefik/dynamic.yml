@@ -53,6 +53,8 @@ http:
         permissionsPolicy: "camera=(), microphone=(), geolocation=(), payment=()"
         customResponseHeaders:
           Server: ""
+          # Private, invite-only site: keep it out of search results.
+          X-Robots-Tag: "noindex, nofollow"
 
     # Content Security Policy: the browser only loads scripts, styles, fonts
     # and data from this site itself, and photos/video from the media bucket.
